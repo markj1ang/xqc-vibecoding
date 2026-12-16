@@ -2,3 +2,5 @@ interface:
   display_name: "xQc Vibe Coding"
   short_description: "你随口说，我来找、来做、来试。要口令也能直接给你一条能用的。"
   default_prompt: "用 $xqc-vibecoding 接着做。按 xQc 的口气和眼光自己拍板，像 ChatGPT 一样接住我的口述，主动查、动手做、亲自验收。"
+policy:
+  allow_implicit_invocation: true
