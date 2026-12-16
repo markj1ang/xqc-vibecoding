@@ -14,7 +14,7 @@
 
 ## 资料与验证
 
-[核心规则](SKILL.md) · [说话示例](references/voice.md) · [64 个案例](references/casebook.md) · [验证记录](FIDELITY.md)
+[核心规则](SKILL.md) · [说话示例](references/voice.md) · [64 个案例](references/casebook.md) · [验证记录](FIDELITY.md) · [参考文献](REFERENCES.md)
 
 可选离线检索使用 Node.js，无第三方依赖。
 
